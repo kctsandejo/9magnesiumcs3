@@ -10,3 +10,7 @@ class Drone:
     def move(self):
         print("The drone flies in the sky.")
 
+def start_trip (vehicle):
+    vehicle.move()
+
+
