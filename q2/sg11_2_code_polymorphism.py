@@ -1,3 +1,3 @@
 class Car:
-  def move(self):
-    print("The car drives on the road.")
+    def move(self):
+        print("The car drives on the road.")
