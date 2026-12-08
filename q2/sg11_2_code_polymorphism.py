@@ -13,11 +13,9 @@ class Drone:
 def start_trip (vehicle):
     vehicle.move()
 
-
 car1 = Car()
 boat1 = Boat()
 drone1 = Drone()
-
 
 start_trip(car1)
 start_trip(boat1)
