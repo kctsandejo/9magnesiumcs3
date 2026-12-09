@@ -1,11 +1,8 @@
 # Computer Science 3 Portfolio
 
 ## Student Information
-
 Kezia Cherisse Taniegra Sandejo
-
 Magnesium
-
 2026-2027
 
 ---
